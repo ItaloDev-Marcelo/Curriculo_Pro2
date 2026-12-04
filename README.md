@@ -1,75 +1,63 @@
-# React + TypeScript + Vite
+# 📄 Currículo-Pro
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Uma aplicação web desenvolvida para ajudar programadores a criar currículos de forma simples e organizada, mesmo quando não sabem exatamente quais informações incluir.
 
-Currently, two official plugins are available:
+O projeto utiliza um formulário dividido em múltiplas etapas para coletar informações relevantes do candidato, permitindo acompanhar uma pré-visualização do currículo conforme os dados são preenchidos.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Ao finalizar, o usuário pode gerar um currículo em PDF.
 
-## React Compiler
+## ✨ Funcionalidades
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Formulário dividido em múltiplas etapas (Multi-step Form).
+- Preenchimento de informações pessoais e profissionais.
+- Organização de experiências, formação acadêmica e habilidades.
+- Pré-visualização do currículo conforme o preenchimento dos dados.
+- Geração de currículo em PDF utilizando jsPDF.
+- Estrutura pensada para facilitar a criação de currículos para vagas de emprego na área de programação.
 
-## Expanding the ESLint configuration
+## 🛠️ Tecnologias utilizadas
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+- React
+- TypeScript
+- Tailwind CSS
+- React Hook Form
+- @hookform/resolvers
+- Zod
+- React Icons
+- jsPDF
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## 🎯 Objetivo do projeto
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+O objetivo é facilitar a criação de currículos para programadores, ajudando a identificar, selecionar e organizar informações relevantes sobre suas experiências, habilidades e qualificações profissionais.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+A proposta é oferecer uma maneira simples de estruturar um currículo, evitando que o candidato tenha dificuldades para decidir o que incluir ou como organizar suas informações.
 
+## 📌 Status do projeto
+
+Atualmente, o CurrículoPro2 está em sua versão **MVP (Minimum Viable Product)**, desenvolvida inicialmente para uso em desktops.
+
+O projeto está em desenvolvimento contínuo, com foco em validar suas funcionalidades principais e aprimorar a experiência do usuário.
+
+## 🔮 Melhorias futuras
+
+- Desenvolver uma versão responsiva para dispositivos móveis.
+- Melhorar o design e a apresentação do currículo em PDF.
+- Adicionar novos modelos de currículo.
+- Implementar opções de personalização dos documentos.
+- Aprimorar a experiência de preenchimento do formulário.
+
+## 🚀 Como executar o projeto
+
+```bash
+git clone https://github.com/ItaloDev-Marcelo/Curriculo_Pro2.git
+
+cd Curriculo_Pro2
+
+npm install
+
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+## 👨‍💻 Desenvolvedor
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
-```
+Desenvolvido por [ItaloDev-Marcelo](https://github.com/ItaloDev-Marcelo).
